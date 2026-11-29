@@ -17,15 +17,6 @@ I'm at the beginning of my development journey. I enjoy learning new concepts, i
 - 🎯 Interested in gaining practical experience and working on real-world projects
 - 🚀 Working toward becoming a skilled software developer
 
-## 🛠️ Programming Languages & Technologies
-
-| Technology | Knowledge Level |
-|---|---|
-| Python | Basic |
-| C++ | Basic |
-| SQL | Basic |
-| MySQL | Basic |
-
 ## 📚 Areas of Interest
 
 - Full Stack Development
